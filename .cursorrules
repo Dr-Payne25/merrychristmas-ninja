@@ -1,0 +1,40 @@
+# merrychristmas.ninja Project - AI Assistant Rules
+
+## Project Overview
+
+This project has TWO parts:
+1. **Christmas Card** (`~/code/christmas/frontend/`) - Public page for everyone
+2. **Mom's Gift** (`~/code/momsGift2025/frontend/`) - Photo gallery requiring login
+
+## CRITICAL: File Locations
+
+- Work in `~/code/christmas/` for infrastructure and Christmas card homepage
+- Work in `~/code/momsGift2025/` for mom's photo gallery
+- **DO NOT modify** `~/code/christmas2025/` - that's the girlfriend's site
+
+## Color Theme
+
+**Blue/Silver Christmas** - NOT green/red like the girlfriend's site:
+- Primary: Royal Blue `#1a365d`
+- Accent: Ice Blue `#60a5fa`
+- Highlight: Silver `#c0c0c0`
+- Background: Dark Blue `#0a1628`
+
+## Workflow
+
+Follow the standard workflow:
+1. **Plan** - Present approach
+2. **Discuss** - Get user approval
+3. **Code** - Implement after approval
+4. **Test** - User tests locally
+5. **Validate** - User confirms completion
+
+## Key Rules
+
+- ❌ Do NOT add coupons to mom's site
+- ❌ Do NOT use green/red colors (use blue/silver)
+- ❌ Do NOT modify christmas2025 repo
+- ✅ Reuse code patterns from girlfriend's site
+- ✅ Test locally before deploying
+- ✅ Ask before running terraform apply or S3 sync
+
