@@ -1,0 +1,6 @@
+# Copy this to terraform.tfvars and fill in values
+
+# Cognito settings from christmas2025 project
+cognito_user_pool_id = "us-west-2_XXXXXXXXX"
+cognito_client_id    = "xxxxxxxxxxxxxxxxxxxxxxxxxx"
+
